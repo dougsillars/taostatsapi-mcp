@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "taostats": {
+      "command": "python",
+      "args": ["/Users/dougsillars/Github/taostatsapi-mcp/server.py"]
+    }
+  }
+}
